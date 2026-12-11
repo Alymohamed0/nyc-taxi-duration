@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 354" font-family="Arial,sans-serif" fill="#f7f6ff">
+<rect width="840" height="354" rx="20" fill="#141321"/>
+<text x="36" y="47" font-size="25" font-weight="bold">How often was the ETA within five minutes?</text>
+<text x="36" y="78" fill="#bcb8d4" font-size="16">June 2016   /   234,136 trips   /   Straight-line distance</text>
+<text x="36" y="134" font-size="17">Under 2 km</text>
+<rect x="185" y="118" width="522" height="20" rx="5" fill="#302d45"/>
+<rect x="185" y="118" width="468.0252" height="20" rx="5" fill="#67e2c9"/>
+<text x="800" y="134" font-size="18" text-anchor="end">89.66%</text>
+<text x="36" y="191" font-size="17">2 to &lt;5 km</text>
+<rect x="185" y="175" width="522" height="20" rx="5" fill="#302d45"/>
+<rect x="185" y="175" width="427.6746" height="20" rx="5" fill="#b497ff"/>
+<text x="800" y="191" font-size="18" text-anchor="end">81.93%</text>
+<text x="36" y="248" font-size="17">5 to &lt;10 km</text>
+<rect x="185" y="232" width="522" height="20" rx="5" fill="#302d45"/>
+<rect x="185" y="232" width="352.2456" height="20" rx="5" fill="#b497ff"/>
+<text x="800" y="248" font-size="18" text-anchor="end">67.48%</text>
+<text x="36" y="305" font-size="17">10 km or more</text>
+<rect x="185" y="289" width="522" height="20" rx="5" fill="#302d45"/>
+<rect x="185" y="289" width="260.217" height="20" rx="5" fill="#b497ff"/>
+<text x="800" y="305" font-size="18" text-anchor="end">49.85%</text>
+</svg>

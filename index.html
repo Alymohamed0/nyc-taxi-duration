@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NYC Taxi | Ali Mohamed</title>
+<meta name="description" content="Try a historical trip duration model trained on over 1.2 million NYC taxi rides.">
+<link rel="stylesheet" href="style.css">
+<script defer src="model.js"></script><script defer src="predict.js"></script><script defer src="app.js"></script>
+</head><body>
+<header><a href="https://alymohamed0.github.io/my-portfolio-/#taxi">← Ali Mohamed</a><a href="https://github.com/Alymohamed0/nyc-taxi-duration">Code &amp; results ↗</a></header>
+<main>
+<p class="label">NEW YORK CITY &nbsp; / &nbsp; 2016</p>
+<h1>How long is the ride<span>?</span></h1>
+<p>Choose two landmarks and a pickup time to estimate a taxi trip in 2016. Times are local to New York.</p>
+<section>
+<div class="inputs">
+<div class="route"><label>Pickup<select id="start"></select></label>
+<button id="swap" aria-label="Swap pickup and destination" title="Swap locations">⇅</button>
+<label>Destination<select id="end"></select></label></div>
+<div class="pair"><label>Pickup day<select id="day"></select></label><label>Pickup hour<select id="hour"></select></label></div>
+</div>
+<div class="result" aria-live="polite">
+<div class="label">Estimated ride time</div><output id="eta"></output>
+<div id="distance"></div><div class="line"></div>
+<div class="label">Same route at other hours</div>
+<div id="compare"></div>
+</div>
+</section>
+<aside><b>How much can you trust the estimate?</b>
+<p id="caution"></p><p>The model learned from 1,216,372 trips. It uses the endpoints and departure time without live traffic or road routing. Airport and longer trips are harder to estimate.</p></aside>
+</main></body></html>
